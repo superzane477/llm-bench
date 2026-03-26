@@ -1,0 +1,18 @@
+suite: coding-benchmark
+models:
+  - openai/gpt-5.4
+  - anthropic/claude-sonnet-4.6
+  - google/gemini-3.1-pro-preview
+  - meta/llama-4-scout-17b-16e-instruct
+runs_per_model: 3
+tasks:
+  - name: fizzbuzz
+    prompt: "Write a Python function that prints FizzBuzz for numbers 1-100"
+  - name: binary-search
+    prompt: "Implement binary search in Python. Return the index or -1 if not found."
+  - name: explain-recursion
+    prompt: "Explain recursion to a beginner in 3 paragraphs"
+  - name: refactor-suggestion
+    prompt: "Given this code, suggest improvements:\n\ndef calc(x):\n  if x == 0: return 0\n  if x == 1: return 1\n  return calc(x-1) + calc(x-2)"
+  - name: sql-query
+    prompt: "Write a SQL query to find the top 5 customers by total order amount, including customer name and total spent"
