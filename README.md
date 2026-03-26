@@ -19,6 +19,7 @@ Works with any service that supports the OpenAI Chat Completions format:
 | Provider | Base URL |
 |----------|----------|
 | OpenRouter | `https://openrouter.ai/api/v1` |
+| ZenMux | `https://zenmux.com/api/v1` |
 | OpenAI | `https://api.openai.com/v1` |
 | Any OpenAI-compatible | `https://your-provider/v1` |
 
@@ -40,7 +41,7 @@ cp env.example .env
 | Variable | Description |
 |----------|-------------|
 | `API_KEY` | Your API key |
-| `API_BASE_URL` | API base URL (e.g. `https://openrouter.ai/api/v1`) |
+| `API_BASE_URL` | API base URL (e.g. `https://zenmux.com/api/v1`) |
 
 ## Usage
 
